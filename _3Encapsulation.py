@@ -4,7 +4,7 @@
 
     # Provide getter and setter methods to access and update marks safely.
 
-    # Prevent marks from being set to a value greater than 100.
+    # Prevent marks from being set to a value greater  than 100.
 
 class Student:
     def __init__(self, name, marks):
@@ -18,7 +18,7 @@ class Student:
         if marks >= 0 and marks <=100:
             self.__marks = marks
         else:
-            print("Invalid marks! Must be between 0 and 100.")
+            print("Invalid marks! Must be  between 0 and 100.")
 
 
 # Example

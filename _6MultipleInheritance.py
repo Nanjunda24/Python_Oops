@@ -17,7 +17,7 @@ class Mother:
 
 class Child(Father, Mother):
     def skills(self):
-        return super().skills() + ", Cooking, Programming"
+        return super().skills() + ", Cooking , Programming"
 
 
 # Example

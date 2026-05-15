@@ -19,7 +19,7 @@ class Employee(Person):
         self.salary = salary
 
     def display(self):
-        print(f"Name: {self.name}, Age: {self.age}, ID: {self.employee_id}, Salary: {self.salary}")
+        print(f"Name: {self.name},  Age: {self.age}, ID: {self.employee_id}, Salary: {self.salary}")
 
 
 # Example

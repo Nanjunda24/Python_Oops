@@ -28,7 +28,7 @@ class BankAccount:
             print("Insufficient Balance!")
         else:
             self.balance -= amount
-            print(f"Withdrew {amount} Successful!!!, Remaining Balance: {self.balance}")
+            print(f"Withdrew {amount} Successful!!, Remaining Balance: {self.balance}")
 
     def display_balance(self):
         print(f"Account {self.account_number} Balance: {self.balance}")
