@@ -18,7 +18,7 @@ class Car(Vehicle):
 
 class Bike(Vehicle):
     def start(self):
-        print("Bike starts with a kick or button.")
+        print("Bike starts  with a kick or button.")
 
 
 # Example

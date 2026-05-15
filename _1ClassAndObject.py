@@ -15,7 +15,7 @@ class Car:
 
     def is_old(self):
         if 2025 - self.year > 10:
-            print("This car is more than 10  years old.")
+            print("This car is more than 10 years old.")
         else:
             print("This car is less than or equal to 10 years old.")
 

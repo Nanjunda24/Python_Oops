@@ -17,7 +17,7 @@ class Mammal(Animal):
 
 class Dog(Mammal):
     def sound(self):
-        print("Dog  Bark")
+        print("Dog Bark")
 
 
 # Example

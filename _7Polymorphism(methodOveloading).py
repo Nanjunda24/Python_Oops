@@ -22,4 +22,4 @@ class ComplexNumber:
 c1 = ComplexNumber(2, 3)
 c2 = ComplexNumber(4, 5)
 c3 = c1 + c2
-print("Sum :", c3)
+print("Sum : ", c3)

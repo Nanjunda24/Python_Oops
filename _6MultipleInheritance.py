@@ -22,4 +22,4 @@ class Child(Father, Mother):
 
 # Example
 c = Child()
-print("Child skills:", c.skills())
+print("Child  skills:", c.skills())

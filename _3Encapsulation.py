@@ -18,7 +18,7 @@ class Student:
         if marks >= 0 and marks <=100:
             self.__marks = marks
         else:
-            print("Invalid marks! Must be  between 0 and 100.")
+            print("Invalid marks! Must be between 0 and 100.")
 
 
 # Example

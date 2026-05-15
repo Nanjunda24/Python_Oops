@@ -41,7 +41,7 @@ l = Library()
 
 l.add_book("Java")
 l.add_book("Python data  structure")
-l.add_book("Nanjunda")
+l.add_book("Nanjunda ")
 l.remove_book("Nanjunda")
 #l.remove_book("Java")
 l#.remove_book("Python data structure")
